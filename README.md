@@ -1,2 +1,3 @@
-# mini-sports-analytics-dhum
+# Mini Sports Analytics Dhum
+
 A repository to test GitHub automation for issue management.
